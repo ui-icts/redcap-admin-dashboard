@@ -1333,9 +1333,9 @@ $(document).ready(function () {
           !data.startsWith("<")
         ) {
           let newJson = data.replaceAll("&quot;", '"');
-          newJson = data.replaceAll("&#40;", '(');
-          newJson = data.replaceAll("&#41;", ')');
-          newJson = data.replaceAll("&#46;", ".")
+          newJson = newJson.replaceAll("&#40;", '(');
+          newJson = newJson.replaceAll("&#41;", ')');
+          newJson = newJson.replaceAll("&#46;", ".");
           newJson = JSON.parse(newJson);
 
           let columns = [];
@@ -1413,9 +1413,9 @@ $(document).ready(function () {
           !data.toLowerCase().startsWith("{&quot")
         ) {
           let newJson = data.replaceAll("&quot;", '"');
-          newJson = data.replaceAll("&#40;", '(');
-          newJson = data.replaceAll("&#41;", ')');
-          newJson = data.replaceAll("&#46;", ".")
+          newJson = newJson.replaceAll("&#40;", '(');
+          newJson = newJson.replaceAll("&#41;", ')');
+          newJson = newJson.replaceAll("&#46;", ".");
           newJson = JSON.parse(newJson);
 
           let columns = [];
